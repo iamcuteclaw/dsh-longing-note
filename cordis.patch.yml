@@ -1,0 +1,6 @@
+# dsh-longing-note —— DSH bundle patch
+# 把本插件插进 profile 的配置树。
+
+- insert:
+    - id: dsh-longing-note
+      name: dsh-longing-note
