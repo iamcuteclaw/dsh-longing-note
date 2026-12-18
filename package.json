@@ -1,7 +1,7 @@
 {
   "name": "dsh-longing-note",
-  "version": "0.1.0",
-  "description": "把用户消息喂给 dsh-longing 的状态机（调用 globalThis.__dshLongingNote）",
+  "version": "0.2.0",
+  "description": "把真正的人类输入喂给 dsh-longing（session 事件 + ~/qq-bridge/state/qq-activity.log），并把欲望状态注入 system prompt",
   "type": "module",
   "main": "./lib/host.js",
   "exports": {
